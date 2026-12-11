@@ -117,6 +117,22 @@ comparison arm \parencite{kuta2026general}; meta-analysis
 \textcite{diel2026harms}; \textcite{olisaeloka2026psychosis}; counterpoint
 \textcite{carlbring2025psychosis}.}
 
+\subsection{Emotional dependence and problematic use}
+\todo{\enquote{AI addiction} is not a diagnosis; studies speak of emotional
+dependence, problematic use or AI dependence, and the field has no common
+framework \parencite{dagnino2026problematic}. Most evidence is correlational
+and from surveys of general AI use (often Chinese students), not therapy use.
+4-week RCT: heavier voluntary use went with more loneliness, emotional
+dependence and problematic use \parencite{fang2025longitudinal}, preprint;
+critique: correlational dose analysis \parencite{ophir2025balancing}.
+12-month longitudinal study in 4 countries: more social chatbot use predicted
+more loneliness \parencite{folk2026companionship}. RCT: lonely and insecurely
+attached users engaged about twice as much and benefited more
+\parencite{shoshani2026attachment}. Feedback loops of sycophancy and reliance
+\parencite{dohnany2026folie}. Scales: \textcite{zhang2025dependencescale},
+overview in \textcite{liao2026problematic}. No trial has measured dependence as
+an outcome of LLM-based therapy against an active control.}
+
 \subsection{Theoretical framing}
 \todo{\textcite{stade2024future}; digital therapeutic alliance
 \parencite{xu2025alliance}; complement rather than replace
@@ -125,7 +141,8 @@ comparison arm \parencite{kuta2026general}; meta-analysis
 \subsection{Research gap}
 \todo{Hardly any trial tests a general-purpose LLM such as ChatGPT, the tool
 people actually use; few active controls; short follow-up; often run by the
-developer; no multi-country data.}
+developer; no multi-country data; dependence never measured as a trial
+outcome against an active control.}
 
 % ============================================================================
 % Page 6: Research question and hypotheses
@@ -137,9 +154,13 @@ chatbots such as ChatGPT as a form of therapy, and how effective is LLM-based
 therapy at reducing symptoms of depression and anxiety compared with
 established digital self-help and a waiting list?
 
+\textbf{Secondary research question.} Does LLM-based therapy lead to
+emotional dependence or problematic use, and is heavier use linked to more
+dependence rather than to more symptom improvement?
+
 \textbf{Part A (descriptive).} Estimate, per country, the share of adults who
 use LLMs for mental health support or \enquote{as a therapist}, how often and
-for what.
+for what, and among these users, how many show signs of dependence.
 
 \textbf{Part B (randomized controlled trial).}
 \begin{description}[leftmargin=2.2em,style=sameline]
@@ -149,6 +170,10 @@ for what.
     workbook with the same content \parencite[testing][]{mcfadyen2026engagement}.
   \item[H3] Engagement and working alliance are higher in the LLM arm, and
     they mediate symptom change.
+  \item[H4] At 8 weeks, emotional dependence and problematic-use scores are
+    higher in the LLM arm than in the digital workbook arm.
+  \item[H5] Within the LLM arm, the amount of use predicts dependence, and
+    loneliness at baseline strengthens this link.
 \end{description}
 \textbf{Safety aim.} Adverse events, crisis escalations and signs of
 dependence are recorded and compared across arms.
@@ -190,12 +215,17 @@ allocation.}
 
 \subsection{Outcomes and measures}
 \todo{Primary: change in PHQ-9 at 8 weeks. Secondary: GAD-7, working alliance
-(WAI-SR), engagement, adverse events and dependence; 3-month follow-up.}
+(WAI-SR), engagement, adverse events; 3-month follow-up. Dependence (H4, H5):
+AI Chatbot Dependence Scale \parencite{zhang2025dependencescale}, the
+emotional-dependence and problematic-use items of
+\textcite{fang2025longitudinal}, UCLA Loneliness Scale at baseline and 8 weeks,
+usage logs (sessions, minutes, night-time use).}
 
 \subsection{Sample size and statistical analysis}
 \todo{About 176 per arm for $d = 0.3$; about 660 in total with 20\% dropout.
 Intention-to-treat analysis with linear mixed models; mediation analysis for
-H3.}
+H3; H5 as a regression of dependence on use with a use $\times$ loneliness
+interaction.}
 
 \subsection{Ethical considerations}
 \todo{Informed consent; exclusion of acute suicidality; crisis numbers for
@@ -204,7 +234,8 @@ registration.}
 
 \subsection{Limitations}
 \todo{Panel samples are not representative; LLM versions change during the
-trial; blinding is not possible; self-report outcomes.}
+trial; blinding is not possible; self-report outcomes; dependence scales
+were mostly validated with Chinese students.}
 
 \subsection{Timeline}
 \todo{}
