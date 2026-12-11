@@ -1,12 +1,21 @@
 {
   "latex-workshop.latex.recipes": [
-    { "name": "latexmk (xelatex + biber)", "tools": ["latexmk"] }
+    {
+      "name": "latexmk (xelatex + biber)",
+      "tools": [
+        "latexmk"
+      ]
+    }
   ],
   "latex-workshop.latex.tools": [
     {
       "name": "latexmk",
       "command": "latexmk",
-      "args": ["-r", "%DIR%/latexmkrc", "%DOC%"],
+      "args": [
+        "-r",
+        "%DIR%/latexmkrc",
+        "%DOC%"
+      ],
       "env": {}
     }
   ],
@@ -18,8 +27,18 @@
   "ltex.language": "en-US",
   "ltex.additionalRules.motherTongue": "de-AT",
   "ltex.dictionary": {
-    "en-US": ["Kassenplatz", "Telefonseelsorge", "Versorgungsforschung", "ÖAGG", "GÖG", "Therabot", "chatbot", "chatbots"]
+    "en-US": [
+      "ÖAGG",
+      "Therabot",
+      "chatbot",
+      "chatbots",
+      "Prolific"
+    ]
   },
-  "files.associations": { "latexmkrc": "perl" },
-  "[latex]": { "editor.wordWrap": "on" }
+  "files.associations": {
+    "latexmkrc": "perl"
+  },
+  "[latex]": {
+    "editor.wordWrap": "on"
+  }
 }

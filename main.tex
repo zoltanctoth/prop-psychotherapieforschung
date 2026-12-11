@@ -1,4 +1,4 @@
-% Research proposal: AI chatbots as a substitute for psychotherapy in Austria
+% Research proposal: AI chatbots as a substitute for psychotherapy, compared across countries
 % Build: latexmk (XeLaTeX + biber), see latexmkrc
 \documentclass[11pt,a4paper]{article}
 
@@ -38,7 +38,7 @@
 
 % ---- Title page data (fill in) ---------------------------------------------
 \newcommand{\papertitle}{Using AI Chatbots Instead of Psychotherapy:\\
-  Prevalence and the Role of Access Barriers in Austria}
+  A Multi-Country Study of Prevalence and Barriers to Care}
 \newcommand{\papersubtitle}{A Research Proposal}
 \newcommand{\paperauthor}{[Author name]}
 \newcommand{\coursetitle}{Psychotherapieforschung}
@@ -80,9 +80,10 @@
 % ============================================================================
 \section{Introduction and State of Research}
 
-\subsection{The treatment gap and access to psychotherapy in Austria}
-\todo{Treatment gap, waiting times for a Kassenplatz, out-of-pocket costs.
-Use course materials on Versorgungsforschung (GÖG 2023).}
+\subsection{The global treatment gap and unequal access to psychotherapy}
+\todo{Treatment gap worldwide; large differences between countries in
+therapists per capita, public funding, waiting times and out-of-pocket costs
+(WHO Mental Health Atlas).}
 
 \subsection{Use of AI chatbots for mental health}
 General-purpose large language models (LLMs) such as ChatGPT have quickly
@@ -113,30 +114,50 @@ limits \parencite{siddals2024perfect,luo2025seeking}.
 \parencite{xu2025alliance}; complement rather than replace
 \parencite{kabrel2026whitespace}.}
 
+\subsection{How the topic is researched globally}
+\todo{Mostly single-country surveys of convenience samples, US-dominated:
+\textcite{stade2026realworld}, \textcite{mcbain2026adolescents},
+\textcite{rackoff2025college}, \textcite{ueda2026helpseeking} (USA);
+\textcite{bernaerts2026realworld} (Belgium); \textcite{cross2024community},
+\textcite{franze2026australia} (Australia); \textcite{hosodaurban2026japan}
+(Japan); \textcite{luo2025seeking} (29 countries, not comparative). Plus
+qualitative work \parencite{siddals2024perfect} and lab safety tests
+\parencite{moore2025stigma,mcbain2025suicide}. Trials of purpose-built bots
+often run outside WEIRD countries \parencite{zhang2025metaanalysis}.}
+
 \subsection{Research gap}
-\todo{No Austrian data on chatbot use as a substitute for therapy; no link yet
-to access barriers.}
+\todo{No study compares countries, and none links chatbot use to how
+accessible psychotherapy is in each health system. Common limitations:
+self-selected samples, self-report only, one country per study, no measures of
+access barriers.}
 
 % ============================================================================
 % Page 6: Research question and hypotheses
 % ============================================================================
 \section{Research Question and Hypotheses}
 
-\textbf{Research question.} How common is it for adults in Austria to use AI
-chatbots such as ChatGPT as a substitute for psychotherapy, and what role do
-barriers to access (waiting time, cost, income) play in this?
+\textbf{Research question.} How common is it, across countries, to use
+general-purpose AI chatbots such as ChatGPT as a substitute for psychotherapy,
+and is this linked to barriers to professional care (waiting time, cost,
+income, availability of therapists)?
 
 \begin{description}[leftmargin=2.2em,style=sameline]
-  \item[H1] People who report more barriers to access (waiting time for a
-    Kassenplatz, cost) are more likely to use a chatbot instead of therapy.
-  \item[H2] Lower income predicts substitute use, even after controlling for
-    symptom severity.
-  \item[H3] Among people with clinically relevant symptoms (PHQ-9 or
-    GAD-7~$\geq$~10), substitute users report lower intention to seek
-    professional help.
+  \item[H1] \emph{(Individual level.)} People who report more barriers to
+    access (waiting time, cost) are more likely to use a chatbot as a
+    substitute for therapy.
+  \item[H2] \emph{(Individual level.)} Lower income predicts substitute use,
+    after controlling for symptom severity (PHQ-9, GAD-7).
+  \item[H3] \emph{(Country level.)} Substitute use is higher in countries with
+    fewer mental health professionals per capita and less public funding for
+    psychotherapy.
+  \item[H4] \emph{(Exploratory.)} Among people with clinically relevant
+    symptoms (PHQ-9 or GAD-7~$\geq$~10), substitute users report lower
+    intention to seek professional help.
 \end{description}
 
-\todo{FINER rationale: feasible, interesting, new, ethical, relevant.}
+\todo{FINER rationale: feasible via an online panel; new because no study
+compares countries; low ethical risk (anonymous survey, crisis numbers for
+each country); relevant to the global treatment gap.}
 
 % ============================================================================
 % Pages 7-10: Method
@@ -144,11 +165,22 @@ barriers to access (waiting time, cost, income) play in this?
 \section{Method}
 
 \subsection{Design}
-\todo{Cross-sectional online survey.}
+\todo{Cross-sectional online survey in 6--8 countries with different care
+systems; individuals nested in countries.}
 
-\subsection{Sample and recruitment}
-\todo{Adults living in Austria, target N $\approx$ 400; recruitment channels;
-inclusion and exclusion criteria.}
+\subsection{Country selection, sample and recruitment}
+\todo{Countries chosen to vary in access to psychotherapy (for example US, UK,
+Germany, Brazil, India, Japan); about 300 adults per country, N $\approx$
+2,000; recruitment through an online panel such as Prolific; inclusion and
+exclusion criteria.}
+
+\subsection{Translation of the questionnaires}
+\todo{Validated language versions of PHQ-9 and GAD-7; forward and back
+translation of the new usage items.}
+
+\subsection{Country-level data}
+\todo{Mental health professionals per 100,000 and public funding for
+psychotherapy, from the WHO Mental Health Atlas.}
 
 \subsection{Measures}
 \todo{Chatbot use items adapted from \textcite{stade2026realworld} and
@@ -159,14 +191,16 @@ attitudes toward professional help-seeking.}
 \todo{}
 
 \subsection{Statistical analysis and power}
-\todo{Logistic regression; a priori power analysis.}
+\todo{Multilevel logistic regression (individuals nested in countries);
+power analysis, noting that 6--8 countries limit country-level inference.}
 
 \subsection{Ethical considerations}
-\todo{Anonymity, GDPR, crisis numbers (Telefonseelsorge 142), ethics
+\todo{Anonymity, GDPR, crisis numbers for each country, ethics
 committee.}
 
 \subsection{Limitations}
-\todo{Self-selected sample; correlational design.}
+\todo{Panel samples are not representative; correlational design;
+measurement equivalence across languages.}
 
 \subsection{Timeline}
 \todo{}
