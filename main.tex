@@ -1,0 +1,191 @@
+% Research proposal: AI chatbots as a substitute for psychotherapy in Austria
+% Build: latexmk (XeLaTeX + biber), see latexmkrc
+\documentclass[11pt,a4paper]{article}
+
+% ---- Fonts and language ----------------------------------------------------
+\usepackage{fontspec}
+\setmainfont{Helvetica}
+\setsansfont{Helvetica}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+
+% ---- Page layout -----------------------------------------------------------
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing                      % 1.5 line spacing (course requirement)
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6\baselineskip}
+
+% ---- Misc ------------------------------------------------------------------
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.75em}{}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\setlist{itemsep=0.2em}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% Visible TODO notes while drafting; set \todofalse before submitting.
+\newif\iftodo \todotrue
+\newcommand{\todo}[1]{\iftodo\textcolor{red!70!black}{[TODO: #1]}\fi}
+
+% ---- References (APA 7) ----------------------------------------------------
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{references.bib}
+
+% ---- Title page data (fill in) ---------------------------------------------
+\newcommand{\papertitle}{Using AI Chatbots Instead of Psychotherapy:\\
+  Prevalence and the Role of Access Barriers in Austria}
+\newcommand{\papersubtitle}{A Research Proposal}
+\newcommand{\paperauthor}{[Author name]}
+\newcommand{\coursetitle}{Psychotherapieforschung}
+\newcommand{\coursenumber}{[Course number]}
+\newcommand{\coursesemester}{[Semester, e.g.\ Winter semester 2026/27]}
+\newcommand{\coursedate}{[Course date]}
+\newcommand{\courseprovider}{ÖAGG}
+
+\hypersetup{pdftitle={Using AI Chatbots Instead of Psychotherapy},
+            pdfauthor={\paperauthor}}
+
+\begin{document}
+
+% ============================================================================
+% Page 1: Title page
+% ============================================================================
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\LARGE\bfseries \papertitle\par}
+  \vspace{0.8cm}
+  {\large \papersubtitle\par}
+  \vspace{3cm}
+  {\large \paperauthor\par}
+  \vfill
+  \begin{tabular}{@{}ll@{}}
+    Course:        & \coursetitle\ (\courseprovider) \\
+    Course number: & \coursenumber \\
+    Semester:      & \coursesemester \\
+    Course date:   & \coursedate \\
+  \end{tabular}
+  \vspace{2cm}
+\end{titlepage}
+
+\setcounter{page}{2}
+
+% ============================================================================
+% Pages 2-5: Introduction / state of research
+% ============================================================================
+\section{Introduction and State of Research}
+
+\subsection{The treatment gap and access to psychotherapy in Austria}
+\todo{Treatment gap, waiting times for a Kassenplatz, out-of-pocket costs.
+Use course materials on Versorgungsforschung (GÖG 2023).}
+
+\subsection{Use of AI chatbots for mental health}
+General-purpose large language models (LLMs) such as ChatGPT have quickly
+become a source of emotional support. In a sample of 1,871 US adults, about
+one in four reported using an LLM for mental health purposes
+\parencite{stade2026realworld}. Among US adolescents and young adults, 19.2\%
+had asked a chatbot for mental health advice, and most of them told no one
+\parencite{mcbain2026adolescents}. European data are scarce: a Belgian survey
+found that many users were also in professional care at the same time
+\parencite{bernaerts2026realworld}. Qualitative studies describe the chatbot as
+an \enquote{emotional sanctuary} that is always available, but also note its
+limits \parencite{siddals2024perfect,luo2025seeking}.
+\todo{Expand.}
+
+\subsection{Evidence of benefit}
+\todo{\textcite{heinz2025therabot}; \textcite{zhang2025metaanalysis};
+\textcite{jaroszewski2026rcts}; \textcite{hatch2025eliza};
+\textcite{fang2025longitudinal} (preprint) and the critique by
+\textcite{ophir2025balancing}.}
+
+\subsection{Risks and safety}
+\todo{\textcite{moore2025stigma}; \textcite{mcbain2025suicide};
+\textcite{diel2026harms}; \textcite{olisaeloka2026psychosis}; counterpoint
+\textcite{carlbring2025psychosis}.}
+
+\subsection{Theoretical framing}
+\todo{\textcite{stade2024future}; digital therapeutic alliance
+\parencite{xu2025alliance}; complement rather than replace
+\parencite{kabrel2026whitespace}.}
+
+\subsection{Research gap}
+\todo{No Austrian data on chatbot use as a substitute for therapy; no link yet
+to access barriers.}
+
+% ============================================================================
+% Page 6: Research question and hypotheses
+% ============================================================================
+\section{Research Question and Hypotheses}
+
+\textbf{Research question.} How common is it for adults in Austria to use AI
+chatbots such as ChatGPT as a substitute for psychotherapy, and what role do
+barriers to access (waiting time, cost, income) play in this?
+
+\begin{description}[leftmargin=2.2em,style=sameline]
+  \item[H1] People who report more barriers to access (waiting time for a
+    Kassenplatz, cost) are more likely to use a chatbot instead of therapy.
+  \item[H2] Lower income predicts substitute use, even after controlling for
+    symptom severity.
+  \item[H3] Among people with clinically relevant symptoms (PHQ-9 or
+    GAD-7~$\geq$~10), substitute users report lower intention to seek
+    professional help.
+\end{description}
+
+\todo{FINER rationale: feasible, interesting, new, ethical, relevant.}
+
+% ============================================================================
+% Pages 7-10: Method
+% ============================================================================
+\section{Method}
+
+\subsection{Design}
+\todo{Cross-sectional online survey.}
+
+\subsection{Sample and recruitment}
+\todo{Adults living in Austria, target N $\approx$ 400; recruitment channels;
+inclusion and exclusion criteria.}
+
+\subsection{Measures}
+\todo{Chatbot use items adapted from \textcite{stade2026realworld} and
+\textcite{mcbain2026adolescents}; PHQ-9; GAD-7; income; waiting time;
+attitudes toward professional help-seeking.}
+
+\subsection{Procedure}
+\todo{}
+
+\subsection{Statistical analysis and power}
+\todo{Logistic regression; a priori power analysis.}
+
+\subsection{Ethical considerations}
+\todo{Anonymity, GDPR, crisis numbers (Telefonseelsorge 142), ethics
+committee.}
+
+\subsection{Limitations}
+\todo{Self-selected sample; correlational design.}
+
+\subsection{Timeline}
+\todo{}
+
+% ============================================================================
+% Page 11 onward: References and AI disclaimer
+% ============================================================================
+\clearpage
+\printbibliography[heading=bibnumbered,title={References}]
+
+\section{Disclaimer on the Use of AI Tools}
+The following AI tools were used in preparing this proposal:
+
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+  \toprule
+  Tool & Task \\
+  \midrule
+  \todo{tool} & \todo{task} \\
+  \bottomrule
+\end{tabularx}
+
+\end{document}
