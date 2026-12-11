@@ -13,7 +13,7 @@ method; from page 11 references and a disclaimer on AI use.
   `\todo{...}` notes print in red; set `\todofalse` before submitting.
 - `references.bib`: 24 sources (APA 7 via biblatex/biber).
 - `papers/`: full-text PDFs. Only openly licensed ones are committed; the rest
-  are gitignored. See `papers/README.md` for each paper's license.
+  are gitignored. See `papers/LICENSES.md` for each paper's license.
 - `latexmkrc`: XeLaTeX + biber build; output in `build/`, `main.pdf` copied to the root.
 
 ## Build

@@ -13,4 +13,4 @@ build/
 *.xdv
 .DS_Store
 
-# Papers whose license does not allow public redistribution (see papers/README.md)
+# Papers whose license does not allow public redistribution (see papers/LICENSES.md)
