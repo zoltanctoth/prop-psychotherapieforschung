@@ -12,3 +12,5 @@ build/
 *.toc
 *.xdv
 .DS_Store
+
+# Papers whose license does not allow public redistribution (see papers/README.md)
