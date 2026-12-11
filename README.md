@@ -1,4 +1,4 @@
-# Research proposal: AI chatbots as a substitute for psychotherapy
+# Research proposal: does LLM-based therapy work?
 
 Research proposal for the ÖAGG course *Psychotherapieforschung*
 (deadline 31 Jan 2027, submit by email as PDF).
@@ -11,7 +11,7 @@ method; from page 11 references and a disclaimer on AI use.
 
 - `main.tex`: the paper. Fill in the title page placeholders at the top.
   `\todo{...}` notes print in red; set `\todofalse` before submitting.
-- `references.bib`: 24 sources (APA 7 via biblatex/biber).
+- `references.bib`: 29 sources (APA 7 via biblatex/biber).
 - `papers/`: full-text PDFs. Only openly licensed ones are committed; the rest
   are gitignored. See `papers/LICENSES.md` for each paper's license.
 - `latexmkrc`: XeLaTeX + biber build; output in `build/`, `main.pdf` copied to the root.

@@ -1,4 +1,4 @@
-% Research proposal: AI chatbots as a substitute for psychotherapy, compared across countries
+% Research proposal: how many people use LLMs as therapy, and does LLM-based therapy work?
 % Build: latexmk (XeLaTeX + biber), see latexmkrc
 \documentclass[11pt,a4paper]{article}
 
@@ -37,8 +37,8 @@
 \addbibresource{references.bib}
 
 % ---- Title page data (fill in) ---------------------------------------------
-\newcommand{\papertitle}{Using AI Chatbots Instead of Psychotherapy:\\
-  A Multi-Country Study of Prevalence and Barriers to Care}
+\newcommand{\papertitle}{Does LLM-Based Therapy Work?\\
+  Prevalence of Use and a Randomized Trial\\ of General-Purpose AI Chatbots}
 \newcommand{\papersubtitle}{A Research Proposal}
 \newcommand{\paperauthor}{[Author name]}
 \newcommand{\coursetitle}{Psychotherapieforschung}
@@ -47,7 +47,7 @@
 \newcommand{\coursedate}{[Course date]}
 \newcommand{\courseprovider}{ÖAGG}
 
-\hypersetup{pdftitle={Using AI Chatbots Instead of Psychotherapy},
+\hypersetup{pdftitle={Does LLM-Based Therapy Work?},
             pdfauthor={\paperauthor}}
 
 \begin{document}
@@ -80,12 +80,12 @@
 % ============================================================================
 \section{Introduction and State of Research}
 
-\subsection{The global treatment gap and unequal access to psychotherapy}
-\todo{Treatment gap worldwide; large differences between countries in
-therapists per capita, public funding, waiting times and out-of-pocket costs
-(WHO Mental Health Atlas).}
+\subsection{What psychotherapy research measures}
+\todo{Efficacy vs effectiveness; symptom outcomes (PHQ-9, GAD-7); RCTs as the
+standard; course readings (e.g.\ Leichsenring 2022, Cuijpers 2021; add to
+references.bib once checked).}
 
-\subsection{Use of AI chatbots for mental health}
+\subsection{How many people use LLMs for mental health}
 General-purpose large language models (LLMs) such as ChatGPT have quickly
 become a source of emotional support. In a sample of 1,871 US adults, about
 one in four reported using an LLM for mental health purposes
@@ -96,11 +96,19 @@ found that many users were also in professional care at the same time
 \parencite{bernaerts2026realworld}. Qualitative studies describe the chatbot as
 an \enquote{emotional sanctuary} that is always available, but also note its
 limits \parencite{siddals2024perfect,luo2025seeking}.
-\todo{Expand.}
+\todo{Expand; most surveys are single-country and US-dominated:
+\textcite{rackoff2025college}, \textcite{ueda2026helpseeking},
+\textcite{cross2024community}, \textcite{franze2026australia},
+\textcite{hosodaurban2026japan}.}
 
-\subsection{Evidence of benefit}
-\todo{\textcite{heinz2025therabot}; \textcite{zhang2025metaanalysis};
-\textcite{jaroszewski2026rcts}; \textcite{hatch2025eliza};
+\subsection{Evidence on effectiveness}
+\todo{First genAI therapy RCT \parencite{heinz2025therabot}; genAI CBT app vs
+digital workbook: more engagement, equal symptom change
+\parencite{mcfadyen2026engagement}; \textcite{campellone2025safety}; trials in
+China \parencite{ye2025students,zhao2025agent}; general chatbot as a
+comparison arm \parencite{kuta2026general}; meta-analysis
+\parencite{zhang2025metaanalysis} and review of clinical samples
+\parencite{jaroszewski2026rcts}; \textcite{hatch2025eliza};
 \textcite{fang2025longitudinal} (preprint) and the critique by
 \textcite{ophir2025balancing}.}
 
@@ -114,93 +122,89 @@ limits \parencite{siddals2024perfect,luo2025seeking}.
 \parencite{xu2025alliance}; complement rather than replace
 \parencite{kabrel2026whitespace}.}
 
-\subsection{How the topic is researched globally}
-\todo{Mostly single-country surveys of convenience samples, US-dominated:
-\textcite{stade2026realworld}, \textcite{mcbain2026adolescents},
-\textcite{rackoff2025college}, \textcite{ueda2026helpseeking} (USA);
-\textcite{bernaerts2026realworld} (Belgium); \textcite{cross2024community},
-\textcite{franze2026australia} (Australia); \textcite{hosodaurban2026japan}
-(Japan); \textcite{luo2025seeking} (29 countries, not comparative). Plus
-qualitative work \parencite{siddals2024perfect} and lab safety tests
-\parencite{moore2025stigma,mcbain2025suicide}. Trials of purpose-built bots
-often run outside WEIRD countries \parencite{zhang2025metaanalysis}.}
-
 \subsection{Research gap}
-\todo{No study compares countries, and none links chatbot use to how
-accessible psychotherapy is in each health system. Common limitations:
-self-selected samples, self-report only, one country per study, no measures of
-access barriers.}
+\todo{Hardly any trial tests a general-purpose LLM such as ChatGPT, the tool
+people actually use; few active controls; short follow-up; often run by the
+developer; no multi-country data.}
 
 % ============================================================================
 % Page 6: Research question and hypotheses
 % ============================================================================
 \section{Research Question and Hypotheses}
 
-\textbf{Research question.} How common is it, across countries, to use
-general-purpose AI chatbots such as ChatGPT as a substitute for psychotherapy,
-and is this linked to barriers to professional care (waiting time, cost,
-income, availability of therapists)?
+\textbf{Research question.} How many people already use general-purpose LLM
+chatbots such as ChatGPT as a form of therapy, and how effective is LLM-based
+therapy at reducing symptoms of depression and anxiety compared with
+established digital self-help and a waiting list?
 
+\textbf{Part A (descriptive).} Estimate, per country, the share of adults who
+use LLMs for mental health support or \enquote{as a therapist}, how often and
+for what.
+
+\textbf{Part B (randomized controlled trial).}
 \begin{description}[leftmargin=2.2em,style=sameline]
-  \item[H1] \emph{(Individual level.)} People who report more barriers to
-    access (waiting time, cost) are more likely to use a chatbot as a
-    substitute for therapy.
-  \item[H2] \emph{(Individual level.)} Lower income predicts substitute use,
-    after controlling for symptom severity (PHQ-9, GAD-7).
-  \item[H3] \emph{(Country level.)} Substitute use is higher in countries with
-    fewer mental health professionals per capita and less public funding for
-    psychotherapy.
-  \item[H4] \emph{(Exploratory.)} Among people with clinically relevant
-    symptoms (PHQ-9 or GAD-7~$\geq$~10), substitute users report lower
-    intention to seek professional help.
+  \item[H1] LLM-based therapy reduces depression symptoms (PHQ-9) more than
+    the waiting list.
+  \item[H2] LLM-based therapy reduces symptoms more than a digital CBT
+    workbook with the same content \parencite[testing][]{mcfadyen2026engagement}.
+  \item[H3] Engagement and working alliance are higher in the LLM arm, and
+    they mediate symptom change.
 \end{description}
+\textbf{Safety aim.} Adverse events, crisis escalations and signs of
+dependence are recorded and compared across arms.
 
-\todo{FINER rationale: feasible via an online panel; new because no study
-compares countries; low ethical risk (anonymous survey, crisis numbers for
-each country); relevant to the global treatment gap.}
+\todo{FINER rationale: first multi-country trial of a general-purpose LLM;
+feasible via an online panel; ethical through the safety protocol and
+excluding high-risk participants; relevant to the many people already using
+these tools.}
 
 % ============================================================================
 % Pages 7-10: Method
 % ============================================================================
 \section{Method}
 
-\subsection{Design}
-\todo{Cross-sectional online survey in 6--8 countries with different care
-systems; individuals nested in countries.}
+\subsection{Design overview}
+\todo{Two parts: (A) cross-sectional prevalence survey in 6--8 countries,
+which also screens for (B) a three-arm pragmatic RCT.}
 
-\subsection{Country selection, sample and recruitment}
-\todo{Countries chosen to vary in access to psychotherapy (for example US, UK,
-Germany, Brazil, India, Japan); about 300 adults per country, N $\approx$
-2,000; recruitment through an online panel such as Prolific; inclusion and
-exclusion criteria.}
+\subsection{Part A: prevalence survey}
+\todo{Countries (for example US, UK, Germany, Brazil, India, Japan); about
+300 adults per country via a panel such as Prolific; usage items adapted from
+\textcite{stade2026realworld} and \textcite{mcbain2026adolescents};
+validated language versions and translation; prevalence with 95\% CIs per
+country.}
 
-\subsection{Translation of the questionnaires}
-\todo{Validated language versions of PHQ-9 and GAD-7; forward and back
-translation of the new usage items.}
+\subsection{Part B: participants}
+\todo{Adults with mild to moderate depression or anxiety (PHQ-9 or GAD-7 of
+5--19), not in therapy; exclusion criteria (acute suicidality, psychosis,
+current treatment); recruitment from Part A.}
 
-\subsection{Country-level data}
-\todo{Mental health professionals per 100,000 and public funding for
-psychotherapy, from the WHO Mental Health Atlas.}
+\subsection{Part B: interventions}
+\todo{Arm 1: general-purpose LLM with a fixed CBT-informed instruction prompt
+and safety protocol, 8 weeks. Arm 2: digital CBT self-help workbook with the
+same content. Arm 3: waiting list, access after the trial.}
 
-\subsection{Measures}
-\todo{Chatbot use items adapted from \textcite{stade2026realworld} and
-\textcite{mcbain2026adolescents}; PHQ-9; GAD-7; income; waiting time;
-attitudes toward professional help-seeking.}
+\subsection{Randomization}
+\todo{1:1:1, stratified by country and baseline severity; concealed
+allocation.}
 
-\subsection{Procedure}
-\todo{}
+\subsection{Outcomes and measures}
+\todo{Primary: change in PHQ-9 at 8 weeks. Secondary: GAD-7, working alliance
+(WAI-SR), engagement, adverse events and dependence; 3-month follow-up.}
 
-\subsection{Statistical analysis and power}
-\todo{Multilevel logistic regression (individuals nested in countries);
-power analysis, noting that 6--8 countries limit country-level inference.}
+\subsection{Sample size and statistical analysis}
+\todo{About 176 per arm for $d = 0.3$; about 660 in total with 20\% dropout.
+Intention-to-treat analysis with linear mixed models; mediation analysis for
+H3.}
 
 \subsection{Ethical considerations}
-\todo{Anonymity, GDPR, crisis numbers for each country, ethics
-committee.}
+\todo{Informed consent; exclusion of acute suicidality; crisis numbers for
+each country; data protection for chat logs; ethics committee approval; trial
+registration.}
 
 \subsection{Limitations}
-\todo{Panel samples are not representative; correlational design;
-measurement equivalence across languages.}
+\todo{Panel samples are not representative; LLM versions change during the
+trial; blinding is not possible; self-report outcomes.}
 
 \subsection{Timeline}
 \todo{}
